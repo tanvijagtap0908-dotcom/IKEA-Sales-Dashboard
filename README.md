@@ -57,17 +57,21 @@ GitHub: https://github.com/tanvijagtap0908-dotcom
 
 ### 1. Business Overview – Revenue Analysis
 
-![Revenue Overview](screenshots/overview-revenue.png)
+<img width="558" height="350" alt="overview-revenue" src="https://github.com/user-attachments/assets/37c24628-e292-418a-90a4-fd3ef368ffa7" />
+
 
 ### 2. Business Overview – Customer Analysis
 
-![Customer Overview](screenshots/overview-customers.png)
+<img width="561" height="348" alt="overview-customer" src="https://github.com/user-attachments/assets/0ec47521-111b-4b7b-abb5-6d686d07751b" />
+
 
 ### 3. RFM Analysis – Country Performance
 
-![RFM Country Analysis](screenshots/rfm-country.png)
+<img width="560" height="348" alt="rfm-country" src="https://github.com/user-attachments/assets/b8784ac9-1ccd-4476-87a4-efa711d3f1fc" />
+
 
 ### 4. RFM Analysis – Segment Performance
 
-![RFM Segment Analysis](screenshots/rfm-segment.png)
+<img width="555" height="346" alt="rfm-segment" src="https://github.com/user-attachments/assets/4b943c1d-a1a1-4a95-924e-36bea31bf91d" />
+
 
