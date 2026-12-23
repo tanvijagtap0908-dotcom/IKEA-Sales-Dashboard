@@ -51,3 +51,23 @@ IKEA-Sales-Dashboard/
 Tanvi Jagtap
 
 GitHub: https://github.com/tanvijagtap0908-dotcom
+
+
+## 📸 Dashboard Preview
+
+### 1. Business Overview – Revenue Analysis
+
+![Revenue Overview](screenshots/overview-revenue.png)
+
+### 2. Business Overview – Customer Analysis
+
+![Customer Overview](screenshots/overview-customers.png)
+
+### 3. RFM Analysis – Country Performance
+
+![RFM Country Analysis](screenshots/rfm-country.png)
+
+### 4. RFM Analysis – Segment Performance
+
+![RFM Segment Analysis](screenshots/rfm-segment.png)
+
